@@ -38,6 +38,24 @@ const PROJECTS = [
     play: 'https://play.google.com/store/apps/details?id=com.eaglesCar.sevenp.app',
     appStore: 'https://apps.apple.com/eg/app/eagles-car/id6749824870',
     shots: [['eagles-1', 'Onboarding'], ['eagles-2', 'Home & popular cars'], ['eagles-3', 'Car details'], ['eagles-4', 'Login'], ['eagles-5', 'Splash screen']] },
+  { id: 'eaglesemp', live: true, icon: 'assets/icons/eagles.webp', name: 'Eagles Car Employee', short: 'Eagles Emp', mono: 'EE', color: '#6BA82A', ink: '#0B0B0F', cat: 'Car rental · Ops', year: '2026', metric: 'Company-side ops', platform: 'Flutter',
+    blurb: 'Companion app for Eagles staff to complete the car rental process from the company side — bookings, vehicles and customer handoff.',
+    did: ['Staff-side rental workflow', 'Booking and vehicle management', 'Customer handoff from company ops'],
+    play: 'https://play.google.com/store/apps/details?id=com.eaglesCarEmplyee.sevenp.app',
+    appStore: '',
+    shots: [] },
+  { id: 'qimah', live: true, icon: '', name: 'QIMAH Academy', short: 'QIMAH', mono: 'QA', color: '#0FB5C9', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'Live LMS client', platform: 'Flutter · iOS & Android',
+    blurb: 'LMS SaaS client for courses, lessons, assessments and progress tracking — shipped on Google Play and the App Store from the shared 7P platform.',
+    did: ['Courses, lessons and assessments', 'Learning progress tracking', 'Production SaaS client release'],
+    play: 'https://play.google.com/store/apps/details?id=com.qema.sevenp.app',
+    appStore: 'https://apps.apple.com/eg/app/qimah-academy/id6802637910',
+    shots: [] },
+  { id: 'edutrend', live: true, icon: '', name: 'EduTrend', short: 'EduTrend', mono: 'ET', color: '#FF4FA3', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'AI-powered LMS', platform: 'Flutter',
+    blurb: 'Educational LMS with AI-powered learning tools for instructors and students — course management, content delivery and progress tracking on the 7P SaaS stack.',
+    did: ['AI-powered learning tools', 'Course management for instructors', 'Student content delivery and progress tracking'],
+    play: 'https://play.google.com/store/apps/details?id=com.EduTrend.sevenp.app',
+    appStore: '',
+    shots: [] },
   { id: 'mas', live: true, icon: '', name: 'Mas Academy', short: 'Mas', mono: 'MA', color: '#3D7BFF', ink: '#FFFFFF', cat: 'Education · LMS', year: '2025', metric: 'Offline encrypted video', platform: 'Flutter · iOS & Android',
     blurb: 'A production LMS client on the 7P SaaS platform. Students take courses with secure offline video that only plays inside the app.',
     did: ['Production LMS on a shared modular codebase', 'Secure offline encrypted video downloading', 'Learning progress tracking across course modules'],
@@ -78,13 +96,13 @@ const JOBS = [
 ];
 
 const STACK = [
-  { name: 'MOBILE', items: ['Flutter', 'Dart', 'Bloc', 'Cubit', 'Hive', 'Flavors'], color: 'var(--accent)', ink: '#0B0B0F' },
+  { name: 'MOBILE', items: ['Flutter', 'Dart', 'Kotlin', 'Bloc', 'Cubit', 'Hive', 'Flavors'], color: 'var(--accent)', ink: '#0B0B0F' },
   { name: 'ARCHITECTURE', items: ['Clean Architecture', 'MVVM', 'MVI', 'SOLID', 'OOP'], color: '#FF5A36', ink: '#0B0B0F' },
-  { name: 'DATA & SERVICES', items: ['Firebase', 'REST APIs', 'Google Maps', 'GitHub Actions'], color: '#3D7BFF', ink: '#FFFFFF' },
+  { name: 'DATA & SERVICES', items: ['Firebase', 'REST APIs', 'Google Maps', 'GitHub Actions', 'Node.js (learning)'], color: '#3D7BFF', ink: '#FFFFFF' },
   { name: 'SHIPPING', items: ['Google Play Console', 'Git', 'Responsive UI', 'Data structures'], color: '#F2F1EC', ink: '#0B0B0F' }
 ];
 
-const MARQUEE = ['FLUTTER', 'DART', 'BLOC', 'CUBIT', 'FIREBASE', 'CLEAN ARCHITECTURE', 'REST APIS', 'ERP', 'LMS'];
+const MARQUEE = ['FLUTTER', 'DART', 'KOTLIN', 'BLOC', 'CUBIT', 'FIREBASE', 'CLEAN ARCHITECTURE', 'NODE.JS', 'ERP', 'LMS'];
 
 /* ---------- icons ---------- */
 const svg = (d, size = 24, extra = '') =>
