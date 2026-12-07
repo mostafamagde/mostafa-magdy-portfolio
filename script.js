@@ -1,5 +1,5 @@
 /* ==========================================================
-   MostOS portfolio — edit the CONFIG and data below.
+   MostOS portfolio — FINAL content.
    ========================================================== */
 const CONFIG = {
   cvUrl: 'assets/Mostafa-Magdy-CV.pdf',
@@ -10,6 +10,7 @@ const CONFIG = {
   whatsapp: 'https://wa.me/201143865112',
   github: 'https://github.com/mostafamagde',
   linkedin: 'https://www.linkedin.com/in/mostafa-magdy-24b16b321/',
+  appStoreDev: 'https://apps.apple.com/eg/developer/omar-elshenawy/id1695297203',
   skipBoot: false
 };
 
@@ -27,12 +28,18 @@ const PROJECTS = [
     appStore: 'https://apps.apple.com/eg/app/jaw-academy/id6455376979',
     shots: [['jaw-1', 'Course details'], ['jaw-2', 'Platform wallet'], ['jaw-3', 'Student dashboard'], ['jaw-4', 'Welcome screen'], ['jaw-5', 'Video playback']] },
   { id: 'firststep', live: true, icon: '', name: 'First Step', short: 'First Step', mono: 'FS', color: '#1F4BFF', ink: '#FFFFFF', cat: 'Education · LMS', year: '2026', metric: '10K+ downloads', platform: 'Flutter · iOS & Android',
-    blurb: 'AI-supported e-learning platform for teachers and students in Egypt — courses, live-style content delivery and progress tracking on the 7P SaaS stack.',
+    blurb: 'AI-supported e-learning platform for teachers and students in Egypt — courses, content delivery and progress tracking on the 7P SaaS stack.',
     did: ['AI-integrated LMS experience', 'Course delivery and progress tracking', 'Production releases on both stores'],
     play: 'https://play.google.com/store/apps/details?id=com.academy.firststep',
     appStore: 'https://apps.apple.com/eg/app/first-step/id6450857139',
     shots: [] },
-  { id: 'eagles', live: true, icon: 'assets/icons/eagles.webp', name: 'Eagles Car', short: 'Eagles', mono: 'EC', color: '#A3CB38', ink: '#0B0B0F', cat: 'Car rental', year: '2026', metric: 'Live on stores', platform: 'Flutter',
+  { id: 'fsteacher', live: true, icon: '', name: 'First Step Teacher', short: 'FS Teacher', mono: 'FT', color: '#3D7BFF', ink: '#FFFFFF', cat: 'Education · LMS Admin', year: '2026', metric: 'Teacher dashboard', platform: 'Flutter · iOS',
+    blurb: 'Admin dashboard for teachers and academy owners — courses, students, exams, live classes, payments and analytics from a phone or tablet.',
+    did: ['Course and lesson management', 'Student, exam and live-class tools', 'Subscriptions, payments and analytics'],
+    play: '',
+    appStore: 'https://apps.apple.com/eg/app/first-step-teacher/id6790129646',
+    shots: [] },
+  { id: 'eagles', live: true, icon: 'assets/icons/eagles.webp', name: 'Eagles Car', short: 'Eagles', mono: 'EC', color: '#A3CB38', ink: '#0B0B0F', cat: 'Car rental', year: '2026', metric: 'Live on stores', platform: 'Flutter · iOS & Android',
     blurb: 'A car rental app that takes customers from browsing cars to a confirmed booking — live on Google Play and the App Store.',
     did: ['Browse the fleet', 'Book a rental', 'Manage bookings'],
     play: 'https://play.google.com/store/apps/details?id=com.eaglesCar.sevenp.app',
@@ -44,11 +51,17 @@ const PROJECTS = [
     play: 'https://play.google.com/store/apps/details?id=com.eaglesCarEmplyee.sevenp.app',
     appStore: '',
     shots: [] },
-  { id: 'qimah', live: true, icon: '', name: 'QIMAH Academy', short: 'QIMAH', mono: 'QA', color: '#0FB5C9', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'Live LMS client', platform: 'Flutter · iOS & Android',
-    blurb: 'LMS SaaS client for courses, lessons, assessments and progress tracking — shipped on Google Play and the App Store from the shared 7P platform.',
-    did: ['Courses, lessons and assessments', 'Learning progress tracking', 'Production SaaS client release'],
-    play: 'https://play.google.com/store/apps/details?id=com.qema.sevenp.app',
-    appStore: 'https://apps.apple.com/eg/app/qimah-academy/id6802637910',
+  { id: 'mas', live: true, icon: '', name: 'Mas Academy', short: 'Mas', mono: 'MA', color: '#0FB5C9', ink: '#0B0B0F', cat: 'Education · LMS', year: '2025', metric: 'Offline encrypted video', platform: 'Flutter · iOS & Android',
+    blurb: 'A production LMS client on the 7P SaaS platform. Students take courses with secure offline video that only plays inside the app.',
+    did: ['Production LMS on a shared modular codebase', 'Secure offline encrypted video downloading', 'Learning progress tracking across course modules'],
+    play: 'https://play.google.com/store/apps/details?id=com.masAcademy.sevenp.app',
+    appStore: 'https://apps.apple.com/eg/app/%D9%85%D8%A7%D8%B3-%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A/id6756302732',
+    shots: [] },
+  { id: 'khaled', live: true, icon: '', name: 'Dr. Khaled Ahmed', short: 'Dr Khaled', mono: 'DK', color: '#FF5A36', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'New UI · live', platform: 'Flutter · iOS & Android',
+    blurb: 'Fully redesigned LMS application built on the scalable UI architecture I helped design for the SaaS platform — live on both stores. Representative of similar SaaS clients such as QIMAH Academy and ElGendy ECU.',
+    did: ['Complete UI redesign on the new modular system', 'Released as a production SaaS client', 'Synced features via shared GitHub workflows'],
+    play: 'https://play.google.com/store/apps/details?id=com.drKhaledAhmed.lms.app.sevenp',
+    appStore: 'https://apps.apple.com/eg/app/%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D8%AE%D8%A7%D9%84%D8%AF-%D8%A7%D8%AD%D9%85%D8%AF/id6738958767',
     shots: [] },
   { id: 'edutrend', live: true, icon: '', name: 'EduTrend', short: 'EduTrend', mono: 'ET', color: '#FF4FA3', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'AI-powered LMS', platform: 'Flutter',
     blurb: 'Educational LMS with AI-powered learning tools for instructors and students — course management, content delivery and progress tracking on the 7P SaaS stack.',
@@ -56,41 +69,30 @@ const PROJECTS = [
     play: 'https://play.google.com/store/apps/details?id=com.EduTrend.sevenp.app',
     appStore: '',
     shots: [] },
-  { id: 'mas', live: true, icon: '', name: 'Mas Academy', short: 'Mas', mono: 'MA', color: '#3D7BFF', ink: '#FFFFFF', cat: 'Education · LMS', year: '2025', metric: 'Offline encrypted video', platform: 'Flutter · iOS & Android',
-    blurb: 'A production LMS client on the 7P SaaS platform. Students take courses with secure offline video that only plays inside the app.',
-    did: ['Production LMS on a shared modular codebase', 'Secure offline encrypted video downloading', 'Learning progress tracking across course modules'],
-    play: 'https://play.google.com/store/apps/details?id=com.masAcademy.sevenp.app',
-    appStore: 'https://apps.apple.com/eg/app/%D9%85%D8%A7%D8%B3-%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A/id6756302732',
+  { id: 'hadota', live: true, icon: '', name: 'Hadota Academy', short: 'Hadota', mono: 'HA', color: '#2BB673', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'Live on App Store', platform: 'Flutter · iOS & Android',
+    blurb: 'All-in-one LMS client for courses, lessons, PDFs, exams, homework and progress tracking — shipped on the 7P SaaS platform and live on the stores.',
+    did: ['Courses, lessons and assessments', 'Homework and progress tracking', 'Production SaaS client release'],
+    play: 'https://play.google.com/store/apps/details?id=com.hadota.sevenp.app',
+    appStore: 'https://apps.apple.com/eg/app/hadota-academy/id6749317482',
     shots: [] },
-  { id: 'khaled', live: true, icon: '', name: 'Dr. Khaled Ahmed', short: 'Dr Khaled', mono: 'DK', color: '#FF5A36', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'New UI · live', platform: 'Flutter',
-    blurb: 'Fully redesigned LMS application built on the scalable UI architecture I helped design for the SaaS platform — now live on both stores.',
-    did: ['Complete UI redesign on the new modular system', 'Released as a production SaaS client', 'Synced features via shared GitHub workflows'],
-    play: 'https://play.google.com/store/apps/details?id=com.drKhaledAhmed.lms.app.sevenp',
-    appStore: 'https://apps.apple.com/eg/app/%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D8%AE%D8%A7%D9%84%D8%AF-%D8%A7%D8%AD%D9%85%D8%AF/id6738958767',
-    shots: [] },
-  { id: 'elgendy', live: true, icon: '', name: 'ElGendy ECU', short: 'ElGendy', mono: 'EG', color: '#2BB673', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'New UI · live', platform: 'Flutter',
-    blurb: 'Automotive training LMS released on the new modular UI system — courses, recorded lessons and engineering consultations for modern vehicle tech.',
-    did: ['Production release on the shared UI architecture', 'SaaS client from the modular LMS codebase', 'Android releases via Google Play Console'],
-    play: 'https://play.google.com/store/apps/details?id=com.elgendyecu.academy.sevenp',
-    appStore: 'https://apps.apple.com/eg/app/elgendyecu/id6478237320',
-    shots: [] },
-  { id: 'linkai', live: false, icon: '', name: 'LinkAI', short: 'LinkAI', mono: 'AI', color: '#0FB5C9', ink: '#0B0B0F', cat: 'Graduation · AI', year: '2025', metric: 'Grade A · college', platform: 'Flutter · Clean Architecture',
+  { id: 'linkai', live: false, icon: '', name: 'LinkAI', short: 'LinkAI', mono: 'AI', color: '#7FA6FF', ink: '#0B0B0F', cat: 'Graduation · AI', year: '2025', metric: 'Grade A · college', platform: 'Flutter · Clean Architecture',
     blurb: 'AI-powered recruitment app with automated voice interviews. Graduation project at Ain Shams University — graded A.',
     did: ['Automated voice interview flow', 'Clean Architecture and scalable state management', 'Recruitment workflow from screening to interview'],
     play: '',
     appStore: '',
-    github: 'https://github.com/mostafamagde/AI_interview_prototype',
+    github: 'https://github.com/mostafamagde/LinkAI.git',
     shots: [] },
-  { id: 'instapay', live: false, icon: '', name: 'Mini InstaPay', short: 'InstaPay', mono: 'IP', color: '#FF4FA3', ink: '#0B0B0F', cat: 'Fintech · personal', year: '2024', metric: 'College build', platform: 'Flutter · Clean Architecture',
+  { id: 'instapay', live: false, icon: '', name: 'Mini InstaPay', short: 'InstaPay', mono: 'IP', color: '#C9C8C2', ink: '#0B0B0F', cat: 'Fintech · personal', year: '2024', metric: 'College build', platform: 'Flutter · Clean Architecture',
     blurb: 'A mini money-transfer app with secure transfers and account management, built with Clean Architecture and REST APIs.',
     did: ['Secure money transfer flows', 'Account management', 'Clean Architecture with RESTful API integration'],
     play: '',
     appStore: '',
+    github: 'https://github.com/mostafamagde/mini_InstaPay',
     shots: [] }
 ];
 
 const JOBS = [
-  { when: 'Oct 2025 — now', org: '7P Marketing & Software', role: 'Flutter Developer', where: 'Cairo', color: 'var(--accent)', note: 'LMS SaaS platform and Focus ERP. New scalable UI architecture across production clients, secure offline video, progress tracking, real-time CRM kanban, and Android releases for 10+ apps.' },
+  { when: 'Oct 2025 — now', org: '7P Marketing & Software', role: 'Flutter Developer', where: 'Cairo', color: 'var(--accent)', note: 'LMS SaaS + Focus ERP. Scalable UI architecture, offline video, progress tracking, real-time CRM kanban, and iOS/Android releases for 10+ apps. iOS apps: apps.apple.com/eg/developer/omar-elshenawy/id1695297203' },
   { when: 'Jul 2025 — Oct 2025', org: 'iCoresoft Software House', role: 'Flutter Developer', where: 'Cairo', color: '#7FA6FF', note: 'Built and maintained Flutter apps, integrated REST APIs, optimised performance, and collaborated in an Agile team.' },
   { when: '2021 — 2025', org: 'Ain Shams University', role: 'B.Sc. Computer & Information Science', where: 'Cairo', color: '#2BB673', note: 'Grade: Very Good. Graduation project: LinkAI — AI recruitment with voice interviews (Grade A).' }
 ];
@@ -99,10 +101,10 @@ const STACK = [
   { name: 'MOBILE', items: ['Flutter', 'Dart', 'Kotlin', 'Bloc', 'Cubit', 'Hive', 'Flavors'], color: 'var(--accent)', ink: '#0B0B0F' },
   { name: 'ARCHITECTURE', items: ['Clean Architecture', 'MVVM', 'MVI', 'SOLID', 'OOP'], color: '#FF5A36', ink: '#0B0B0F' },
   { name: 'DATA & SERVICES', items: ['Firebase', 'REST APIs', 'Google Maps', 'GitHub Actions', 'Node.js (learning)'], color: '#3D7BFF', ink: '#FFFFFF' },
-  { name: 'SHIPPING', items: ['Google Play Console', 'Git', 'Responsive UI', 'Data structures'], color: '#F2F1EC', ink: '#0B0B0F' }
+  { name: 'SHIPPING', items: ['Google Play Console', 'App Store', 'Git', 'Responsive UI'], color: '#F2F1EC', ink: '#0B0B0F' }
 ];
 
-const MARQUEE = ['FLUTTER', 'DART', 'KOTLIN', 'BLOC', 'CUBIT', 'FIREBASE', 'CLEAN ARCHITECTURE', 'NODE.JS', 'ERP', 'LMS'];
+const MARQUEE = ['FLUTTER', 'DART', 'KOTLIN', 'BLOC', 'CUBIT', 'FIREBASE', 'CLEAN ARCHITECTURE', 'NODE.JS', 'ERP', 'LMS', 'IOS', 'ANDROID'];
 
 /* ---------- icons ---------- */
 const svg = (d, size = 24, extra = '') =>
@@ -239,12 +241,18 @@ function aboutBody() {
       <span style="font-family:var(--display);font-weight:800;font-size:20px">Mostafa Magdy</span>
       <span style="font-size:13px;color:var(--muted)">Flutter Developer · Cairo, Egypt</span>
     </div>
-    <p class="para rise" style="line-height:1.6;animation-delay:.16s">I ship scalable SaaS mobile apps with Clean Architecture and Bloc/Cubit. At 7P I help run a modular LMS platform across 10+ live production apps — including Jaw Academy (50K+ downloads) — and I built core Focus ERP modules: HR, CRM, project management and real-time kanban.</p>
+    <p class="para rise" style="line-height:1.6;animation-delay:.16s">I ship scalable SaaS mobile apps with Clean Architecture and Bloc/Cubit. At 7P I help run a modular LMS platform across 10+ live production apps — including Jaw Academy (50K+ downloads) — and I built core Focus ERP modules: HR, CRM, project management and real-time kanban. Strong with Kotlin; currently learning Node.js.</p>
     <div class="two rise" style="animation-delay:.24s">
       <div class="box"><span class="big accent">50K+</span><small style="font-size:12px;color:var(--muted)">downloads on Jaw Academy</small></div>
       <div class="box"><span class="big coral">Live</span><small style="font-size:12px;color:var(--muted)">ERP + LMS apps on the stores</small></div>
     </div>
     <div class="box rise" style="padding:14px;gap:4px;animation-delay:.32s">
+      <span class="kicker">IOS RELEASES</span>
+      <b>App Store developer page</b>
+      <span style="font-size:13px;color:#C9C8C2;line-height:1.5">Most of our iOS apps ship under Omar Elshenawy on the App Store.</span>
+      <a class="btn ghost" style="margin-top:8px" ${ext(CONFIG.appStoreDev)}>Open App Store apps</a>
+    </div>
+    <div class="box rise" style="padding:14px;gap:4px;animation-delay:.36s">
       <span class="kicker">WHERE IT STARTED</span>
       <b>B.Sc. Computer &amp; Information Science, Ain Shams University</b>
       <span style="font-size:13px;color:#C9C8C2;line-height:1.5">2021–2025 · Very Good. Graduation project: LinkAI — AI-powered recruitment with automated voice interviews (Grade A).</span>
