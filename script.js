@@ -10,7 +10,6 @@ const CONFIG = {
   whatsapp: 'https://wa.me/201143865112',
   github: 'https://github.com/mostafamagde',
   linkedin: 'https://www.linkedin.com/in/mostafa-magdy-24b16b321/',
-  appStoreDev: 'https://apps.apple.com/eg/developer/omar-elshenawy/id1695297203',
   skipBoot: false
 };
 
@@ -92,7 +91,7 @@ const PROJECTS = [
 ];
 
 const JOBS = [
-  { when: 'Oct 2025 — now', org: '7P Marketing & Software', role: 'Flutter Developer', where: 'Cairo', color: 'var(--accent)', note: 'LMS SaaS + Focus ERP. Scalable UI architecture, offline video, progress tracking, real-time CRM kanban, and iOS/Android releases for 10+ apps. iOS apps: apps.apple.com/eg/developer/omar-elshenawy/id1695297203' },
+  { when: 'Oct 2025 — now', org: '7P Marketing & Software', role: 'Flutter Developer', where: 'Cairo', color: 'var(--accent)', note: 'LMS SaaS + Focus ERP. Scalable UI architecture, offline video, progress tracking, real-time CRM kanban, and iOS/Android releases for 10+ apps on Google Play and the App Store.' },
   { when: 'Jul 2025 — Oct 2025', org: 'iCoresoft Software House', role: 'Flutter Developer', where: 'Cairo', color: '#7FA6FF', note: 'Built and maintained Flutter apps, integrated REST APIs, optimised performance, and collaborated in an Agile team.' },
   { when: '2021 — 2025', org: 'Ain Shams University', role: 'B.Sc. Computer & Information Science', where: 'Cairo', color: '#2BB673', note: 'Grade: Very Good. Graduation project: LinkAI — AI recruitment with voice interviews (Grade A).' }
 ];
@@ -247,12 +246,6 @@ function aboutBody() {
       <div class="box"><span class="big coral">Live</span><small style="font-size:12px;color:var(--muted)">ERP + LMS apps on the stores</small></div>
     </div>
     <div class="box rise" style="padding:14px;gap:4px;animation-delay:.32s">
-      <span class="kicker">IOS RELEASES</span>
-      <b>App Store developer page</b>
-      <span style="font-size:13px;color:#C9C8C2;line-height:1.5">Most of our iOS apps ship under Omar Elshenawy on the App Store.</span>
-      <a class="btn ghost" style="margin-top:8px" ${ext(CONFIG.appStoreDev)}>Open App Store apps</a>
-    </div>
-    <div class="box rise" style="padding:14px;gap:4px;animation-delay:.36s">
       <span class="kicker">WHERE IT STARTED</span>
       <b>B.Sc. Computer &amp; Information Science, Ain Shams University</b>
       <span style="font-size:13px;color:#C9C8C2;line-height:1.5">2021–2025 · Very Good. Graduation project: LinkAI — AI-powered recruitment with automated voice interviews (Grade A).</span>
