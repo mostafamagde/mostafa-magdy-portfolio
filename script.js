@@ -14,44 +14,56 @@ const CONFIG = {
 };
 
 const PROJECTS = [
-  { id: 'focus', icon: 'assets/icons/focus.webp', name: 'Focus ERP', short: 'Focus', mono: 'FE', color: '#7B3FF2', ink: '#FFFFFF', cat: 'Business ERP', year: '2026', metric: 'HR · CRM · Projects', platform: 'Flutter · iOS & Android',
+  { id: 'focus', live: true, icon: 'assets/icons/focus.webp', name: 'Focus ERP', short: 'Focus', mono: 'FE', color: '#7B3FF2', ink: '#FFFFFF', cat: 'Business ERP', year: '2026', metric: 'HR · CRM · Projects', platform: 'Flutter · iOS & Android',
     blurb: 'A production ERP for sales and operations teams on the move. I implemented and integrated core modules — HR, project management and CRM — plus real-time kanban boards for leads and customers.',
     did: ['HR, project management and CRM modules', 'Real-time kanban lists for leads & customers', 'Module integration across the ERP stack', 'Shipped to App Store and Google Play'],
     play: 'https://play.google.com/store/apps/details?id=com.focus.sevenp.app',
     appStore: 'https://apps.apple.com/eg/app/focus-erp/id6758732325',
     shots: [['focus-1', 'Home & quick add'], ['focus-2', 'Cash flow & clients'], ['focus-3', 'Invoice details'], ['focus-4', 'Calls & follow-ups'], ['focus-5', 'Lead details']] },
-  { id: 'mas', icon: '', name: 'Mas Academy', short: 'Mas', mono: 'MA', color: '#1F4BFF', ink: '#FFFFFF', cat: 'Education · LMS', year: '2025', metric: 'Offline encrypted video', platform: 'Flutter · iOS & Android',
+  { id: 'jaw', live: true, icon: 'assets/icons/jaw.webp', name: 'Jaw Academy', short: 'Jaw', mono: 'JA', color: '#FF8A00', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: '50K+ downloads', platform: 'Flutter · iOS & Android',
+    blurb: 'Flagship LMS on the 7P platform — courses, assessments and student progress. One of the highest-traffic apps shipping from the shared SaaS codebase.',
+    did: ['Courses, assessments and student dashboards', 'Production client on the modular LMS platform', 'Shipped and maintained on Google Play and App Store'],
+    play: 'https://play.google.com/store/apps/details?id=com.jaw.academy',
+    appStore: 'https://apps.apple.com/eg/app/jaw-academy/id6455376979',
+    shots: [['jaw-1', 'Course details'], ['jaw-2', 'Platform wallet'], ['jaw-3', 'Student dashboard'], ['jaw-4', 'Welcome screen'], ['jaw-5', 'Video playback']] },
+  { id: 'firststep', live: true, icon: '', name: 'First Step', short: 'First Step', mono: 'FS', color: '#1F4BFF', ink: '#FFFFFF', cat: 'Education · LMS', year: '2026', metric: '10K+ downloads', platform: 'Flutter · iOS & Android',
+    blurb: 'AI-supported e-learning platform for teachers and students in Egypt — courses, live-style content delivery and progress tracking on the 7P SaaS stack.',
+    did: ['AI-integrated LMS experience', 'Course delivery and progress tracking', 'Production releases on both stores'],
+    play: 'https://play.google.com/store/apps/details?id=com.academy.firststep',
+    appStore: 'https://apps.apple.com/eg/app/first-step/id6450857139',
+    shots: [] },
+  { id: 'eagles', live: true, icon: 'assets/icons/eagles.webp', name: 'Eagles Car', short: 'Eagles', mono: 'EC', color: '#A3CB38', ink: '#0B0B0F', cat: 'Car rental', year: '2026', metric: 'Live on stores', platform: 'Flutter',
+    blurb: 'A car rental app that takes customers from browsing cars to a confirmed booking — live on Google Play and the App Store.',
+    did: ['Browse the fleet', 'Book a rental', 'Manage bookings'],
+    play: 'https://play.google.com/store/apps/details?id=com.eaglesCar.sevenp.app',
+    appStore: 'https://apps.apple.com/eg/app/eagles-car/id6749824870',
+    shots: [['eagles-1', 'Onboarding'], ['eagles-2', 'Home & popular cars'], ['eagles-3', 'Car details'], ['eagles-4', 'Login'], ['eagles-5', 'Splash screen']] },
+  { id: 'mas', live: true, icon: '', name: 'Mas Academy', short: 'Mas', mono: 'MA', color: '#3D7BFF', ink: '#FFFFFF', cat: 'Education · LMS', year: '2025', metric: 'Offline encrypted video', platform: 'Flutter · iOS & Android',
     blurb: 'A production LMS client on the 7P SaaS platform. Students take courses with secure offline video that only plays inside the app.',
     did: ['Production LMS on a shared modular codebase', 'Secure offline encrypted video downloading', 'Learning progress tracking across course modules'],
     play: 'https://play.google.com/store/apps/details?id=com.masAcademy.sevenp.app',
     appStore: 'https://apps.apple.com/eg/app/%D9%85%D8%A7%D8%B3-%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A/id6756302732',
     shots: [] },
-  { id: 'khaled', icon: '', name: 'Dr. Khaled Ahmed', short: 'Dr Khaled', mono: 'DK', color: '#FF8A00', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'New UI architecture', platform: 'Flutter',
+  { id: 'khaled', live: true, icon: '', name: 'Dr. Khaled Ahmed', short: 'Dr Khaled', mono: 'DK', color: '#FF5A36', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'New UI · live', platform: 'Flutter',
     blurb: 'Fully redesigned LMS application built on the scalable UI architecture I helped design for the SaaS platform — now live on both stores.',
     did: ['Complete UI redesign on the new modular system', 'Released as a production SaaS client', 'Synced features via shared GitHub workflows'],
     play: 'https://play.google.com/store/apps/details?id=com.drKhaledAhmed.lms.app.sevenp',
     appStore: 'https://apps.apple.com/eg/app/%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D8%AE%D8%A7%D9%84%D8%AF-%D8%A7%D8%AD%D9%85%D8%AF/id6738958767',
     shots: [] },
-  { id: 'elgendy', icon: '', name: 'ElGendy ECU', short: 'ElGendy', mono: 'EG', color: '#2BB673', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'New modular UI', platform: 'Flutter',
+  { id: 'elgendy', live: true, icon: '', name: 'ElGendy ECU', short: 'ElGendy', mono: 'EG', color: '#2BB673', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'New UI · live', platform: 'Flutter',
     blurb: 'Automotive training LMS released on the new modular UI system — courses, recorded lessons and engineering consultations for modern vehicle tech.',
     did: ['Production release on the shared UI architecture', 'SaaS client from the modular LMS codebase', 'Android releases via Google Play Console'],
     play: 'https://play.google.com/store/apps/details?id=com.elgendyecu.academy.sevenp',
     appStore: 'https://apps.apple.com/eg/app/elgendyecu/id6478237320',
     shots: [] },
-  { id: 'eagles', icon: 'assets/icons/eagles.webp', name: 'Eagles Car', short: 'Eagles', mono: 'EC', color: '#A3CB38', ink: '#0B0B0F', cat: 'Car rental', year: '2026', metric: 'Booking app', platform: 'Flutter',
-    blurb: 'A car rental app that takes customers from browsing cars to a confirmed booking — one of the production apps shipped at 7P.',
-    did: ['Browse the fleet', 'Book a rental', 'Manage bookings'],
-    play: 'https://play.google.com/store/apps/details?id=com.eaglesCar.sevenp.app',
-    appStore: 'https://apps.apple.com/eg/app/eagles-car/id6749824870',
-    shots: [['eagles-1', 'Onboarding'], ['eagles-2', 'Home & popular cars'], ['eagles-3', 'Car details'], ['eagles-4', 'Login'], ['eagles-5', 'Splash screen']] },
-  { id: 'linkai', icon: '', name: 'LinkAI', short: 'LinkAI', mono: 'AI', color: '#0FB5C9', ink: '#0B0B0F', cat: 'Graduation · AI', year: '2025', metric: 'Grade A', platform: 'Flutter · Clean Architecture',
+  { id: 'linkai', live: false, icon: '', name: 'LinkAI', short: 'LinkAI', mono: 'AI', color: '#0FB5C9', ink: '#0B0B0F', cat: 'Graduation · AI', year: '2025', metric: 'Grade A · college', platform: 'Flutter · Clean Architecture',
     blurb: 'AI-powered recruitment app with automated voice interviews. Graduation project at Ain Shams University — graded A.',
     did: ['Automated voice interview flow', 'Clean Architecture and scalable state management', 'Recruitment workflow from screening to interview'],
     play: '',
     appStore: '',
     github: 'https://github.com/mostafamagde/AI_interview_prototype',
     shots: [] },
-  { id: 'instapay', icon: '', name: 'Mini InstaPay', short: 'InstaPay', mono: 'IP', color: '#FF4FA3', ink: '#0B0B0F', cat: 'Fintech', year: '2024', metric: 'Transfers & accounts', platform: 'Flutter · Clean Architecture',
+  { id: 'instapay', live: false, icon: '', name: 'Mini InstaPay', short: 'InstaPay', mono: 'IP', color: '#FF4FA3', ink: '#0B0B0F', cat: 'Fintech · personal', year: '2024', metric: 'College build', platform: 'Flutter · Clean Architecture',
     blurb: 'A mini money-transfer app with secure transfers and account management, built with Clean Architecture and REST APIs.',
     did: ['Secure money transfer flows', 'Account management', 'Clean Architecture with RESTful API integration'],
     play: '',
@@ -127,11 +139,11 @@ function lockView() {
     <div class="spacer"></div>
     <div class="notif rise" style="animation-delay:.35s">
       <span class="notif-icon" style="background:#7B3FF2;color:#fff">FE</span>
-      <div class="notif-text"><b>Focus ERP</b><span>HR, CRM & projects live on the stores.</span></div>
+      <div class="notif-text"><b>Focus ERP</b><span>HR, CRM & live kanban on the stores.</span></div>
     </div>
     <div class="notif rise" style="animation-delay:.5s">
-      <span class="notif-icon" style="background:#1F4BFF;color:#fff">MA</span>
-      <div class="notif-text"><b>Mas Academy</b><span>Secure offline video shipping in production.</span></div>
+      <span class="notif-icon" style="background:#FF8A00;color:#0B0B0F">JA</span>
+      <div class="notif-text"><b>Jaw Academy</b><span>Passed 50K downloads on Google Play.</span></div>
     </div>
     <button class="unlock rise" style="animation-delay:.65s" data-action="unlock"><span class="nudge" style="display:flex">${ICON.up}</span>Tap to unlock</button>
   </div>`;
@@ -177,9 +189,13 @@ function projectBody(p) {
   if (p.play) storeButtons.push(`<a class="btn light" ${ext(p.play)}>Google Play</a>`);
   if (p.appStore) storeButtons.push(`<a class="btn ghost" ${ext(p.appStore)}>App Store</a>`);
   if (p.github) storeButtons.push(`<a class="btn ghost" ${ext(p.github)}>GitHub</a>`);
+  const badge = p.live
+    ? `<span class="status-badge live">Live on stores</span>`
+    : `<span class="status-badge college">College / personal</span>`;
   return `<div class="stack-col">
     <div class="proj-hero rise" style="background:${p.color};color:${p.ink}">
       <span class="ghost">${p.mono}</span>
+      ${badge}
       <span class="meta">${esc(p.cat)} · ${p.year}</span>
       <span class="name">${esc(p.name)}</span>
     </div>
@@ -205,10 +221,10 @@ function aboutBody() {
       <span style="font-family:var(--display);font-weight:800;font-size:20px">Mostafa Magdy</span>
       <span style="font-size:13px;color:var(--muted)">Flutter Developer · Cairo, Egypt</span>
     </div>
-    <p class="para rise" style="line-height:1.6;animation-delay:.16s">I ship scalable SaaS mobile apps with Clean Architecture and Bloc/Cubit. At 7P I help run a modular LMS platform across 10+ production apps, and I built core Focus ERP modules — HR, CRM, project management and real-time kanban. I care about code the next developer can actually read.</p>
+    <p class="para rise" style="line-height:1.6;animation-delay:.16s">I ship scalable SaaS mobile apps with Clean Architecture and Bloc/Cubit. At 7P I help run a modular LMS platform across 10+ live production apps — including Jaw Academy (50K+ downloads) — and I built core Focus ERP modules: HR, CRM, project management and real-time kanban.</p>
     <div class="two rise" style="animation-delay:.24s">
-      <div class="box"><span class="big accent">10+</span><small style="font-size:12px;color:var(--muted)">SaaS apps coordinated from one codebase</small></div>
-      <div class="box"><span class="big coral">ERP</span><small style="font-size:12px;color:var(--muted)">HR · CRM · projects · live boards</small></div>
+      <div class="box"><span class="big accent">50K+</span><small style="font-size:12px;color:var(--muted)">downloads on Jaw Academy</small></div>
+      <div class="box"><span class="big coral">Live</span><small style="font-size:12px;color:var(--muted)">ERP + LMS apps on the stores</small></div>
     </div>
     <div class="box rise" style="padding:14px;gap:4px;animation-delay:.32s">
       <span class="kicker">WHERE IT STARTED</span>
@@ -324,9 +340,9 @@ function renderMarquee() {
 
 function renderCards() {
   const cards = PROJECTS.map((p, i) => `
-    <a href="#device" data-open="${p.id}" class="card" style="background:${p.color};color:${p.ink}">
+    <a href="#device" data-open="${p.id}" class="card${p.live ? ' card-live' : ' card-college'}" style="background:${p.color};color:${p.ink}">
       <span class="ghost" aria-hidden="true">${p.mono}</span>
-      <div class="card-top"><span>${pad(i + 1)} · ${p.year}</span><span class="card-arrow">${ICON.arrow}</span></div>
+      <div class="card-top"><span>${pad(i + 1)} · ${p.year}</span>${p.live ? '<span class="card-live-tag">LIVE</span>' : '<span class="card-college-tag">COLLEGE</span>'}<span class="card-arrow">${ICON.arrow}</span></div>
       <div class="card-bottom">${p.icon ? `<span class="card-icon"><img src="${esc(p.icon)}" alt="" loading="lazy"></span>` : ''}<b>${esc(p.name)}</b><span>${esc(p.cat)} — ${esc(p.metric)}</span></div>
     </a>`).join('');
   document.getElementById('apps-grid').innerHTML = cards + `
