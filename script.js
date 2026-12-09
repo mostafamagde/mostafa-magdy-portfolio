@@ -2,7 +2,7 @@
    MostOS portfolio — FINAL content.
    ========================================================== */
 const CONFIG = {
-  cvUrl: 'assets/Mostafa-Magdy-CV.pdf',
+  cvUrl: 'https://drive.google.com/drive/folders/1g4VPJ32I8MTs7D9Mq2eIyOpDPkHcQiXA?usp=sharing',
   photoUrl: '',  // leave empty to show "MM"
   email: 'mostafamagde227@gmail.com',
   phone: '+20 114 386 5112',
@@ -26,30 +26,28 @@ const PROJECTS = [
     play: 'https://play.google.com/store/apps/details?id=com.jaw.academy',
     appStore: 'https://apps.apple.com/eg/app/jaw-academy/id6455376979',
     shots: [['jaw-1.webp', 'Course details'], ['jaw-2.webp', 'Platform wallet'], ['jaw-3.webp', 'Student dashboard'], ['jaw-4.webp', 'Welcome screen'], ['jaw-5.webp', 'Video playback']] },
-  { id: 'firststep', live: true, icon: 'assets/icons/firststep.png', name: 'First Step', short: 'First Step', mono: 'FS', color: '#1F4BFF', ink: '#FFFFFF', cat: 'Education · LMS', year: '2026', metric: '10K+ downloads', platform: 'Flutter · iOS & Android',
-    blurb: 'AI-supported e-learning platform for teachers and students in Egypt — courses, content delivery and progress tracking on the 7P SaaS stack.',
-    did: ['AI-integrated LMS experience', 'Course delivery and progress tracking', 'Production releases on both stores'],
+  { id: 'firststep', live: true, icon: 'assets/icons/firststep.png', name: 'First Step', short: 'First Step', mono: 'FS', color: '#1F4BFF', ink: '#FFFFFF', cat: 'Education · LMS', year: '2026', metric: 'Student + Teacher apps', platform: 'Flutter · iOS & Android',
+    blurb: 'AI-supported learning platform with a student app and a teacher/admin dashboard — courses, live classes, payments, analytics and progress tracking on the 7P SaaS stack.',
+    did: ['Student LMS experience with AI-supported learning', 'Teacher dashboard for courses, students, exams and live classes', 'Subscriptions, payments and academy analytics', '10K+ downloads on the student app'],
     play: 'https://play.google.com/store/apps/details?id=com.academy.firststep',
     appStore: 'https://apps.apple.com/eg/app/first-step/id6450857139',
-    shots: [['firststep-1.webp', 'Home'], ['firststep-2.webp', 'Courses'], ['firststep-3.webp', 'Lesson'], ['firststep-4.webp', 'Progress']] },
-  { id: 'fsteacher', live: true, icon: 'assets/icons/fsteacher.png', name: 'First Step Teacher', short: 'FS Teacher', mono: 'FT', color: '#3D7BFF', ink: '#FFFFFF', cat: 'Education · LMS Admin', year: '2026', metric: 'Teacher dashboard', platform: 'Flutter · iOS',
-    blurb: 'Admin dashboard for teachers and academy owners — courses, students, exams, live classes, payments and analytics from a phone or tablet.',
-    did: ['Course and lesson management', 'Student, exam and live-class tools', 'Subscriptions, payments and analytics'],
-    play: '',
-    appStore: 'https://apps.apple.com/eg/app/first-step-teacher/id6790129646',
-    shots: [['fsteacher-1.jpg', 'Dashboard'], ['fsteacher-2.jpg', 'Courses'], ['fsteacher-3.jpg', 'Students'], ['fsteacher-4.jpg', 'Analytics']] },
-  { id: 'eagles', live: true, icon: 'assets/icons/eagles.png', name: 'Eagles Car', short: 'Eagles', mono: 'EC', color: '#A3CB38', ink: '#0B0B0F', cat: 'Car rental', year: '2026', metric: 'Live on stores', platform: 'Flutter · iOS & Android',
-    blurb: 'A car rental app that takes customers from browsing cars to a confirmed booking — live on Google Play and the App Store.',
-    did: ['Browse the fleet', 'Book a rental', 'Manage bookings'],
+    companions: [
+      { label: 'Student app · Google Play', url: 'https://play.google.com/store/apps/details?id=com.academy.firststep' },
+      { label: 'Student app · App Store', url: 'https://apps.apple.com/eg/app/first-step/id6450857139' },
+      { label: 'Teacher dashboard · App Store', url: 'https://apps.apple.com/eg/app/first-step-teacher/id6790129646' }
+    ],
+    shots: [['firststep-1.webp', 'Student home'], ['firststep-2.webp', 'Courses'], ['fsteacher-1.jpg', 'Teacher dashboard'], ['fsteacher-2.jpg', 'Course management'], ['fsteacher-3.jpg', 'Students'], ['firststep-4.webp', 'Progress']] },
+  { id: 'eagles', live: true, icon: 'assets/icons/eagles.png', name: 'Eagles Car', short: 'Eagles', mono: 'EC', color: '#A3CB38', ink: '#0B0B0F', cat: 'Car rental', year: '2026', metric: 'Customer + Employee apps', platform: 'Flutter · iOS & Android',
+    blurb: 'Car rental product with a customer booking app and an employee ops app so staff can complete rentals from the company side.',
+    did: ['Customer fleet browse, booking and booking management', 'Employee app for bookings, vehicles and customer handoff', 'Shipped customer app on Google Play and App Store'],
     play: 'https://play.google.com/store/apps/details?id=com.eaglesCar.sevenp.app',
     appStore: 'https://apps.apple.com/eg/app/eagles-car/id6749824870',
-    shots: [['eagles-1.webp', 'Onboarding'], ['eagles-2.webp', 'Home & popular cars'], ['eagles-3.webp', 'Car details'], ['eagles-4.webp', 'Login'], ['eagles-5.webp', 'Splash screen']] },
-  { id: 'eaglesemp', live: true, icon: 'assets/icons/eaglesemp.webp', name: 'Eagles Car Employee', short: 'Eagles Emp', mono: 'EE', color: '#6BA82A', ink: '#0B0B0F', cat: 'Car rental · Ops', year: '2026', metric: 'Company-side ops', platform: 'Flutter',
-    blurb: 'Companion app for Eagles staff to complete the car rental process from the company side — bookings, vehicles and customer handoff.',
-    did: ['Staff-side rental workflow', 'Booking and vehicle management', 'Customer handoff from company ops'],
-    play: 'https://play.google.com/store/apps/details?id=com.eaglesCarEmplyee.sevenp.app',
-    appStore: '',
-    shots: [['eaglesemp-1.webp', 'Home'], ['eaglesemp-2.webp', 'Bookings'], ['eaglesemp-3.webp', 'Vehicle'], ['eaglesemp-4.webp', 'Customer'], ['eaglesemp-5.webp', 'Status']] },
+    companions: [
+      { label: 'Customer · Google Play', url: 'https://play.google.com/store/apps/details?id=com.eaglesCar.sevenp.app' },
+      { label: 'Customer · App Store', url: 'https://apps.apple.com/eg/app/eagles-car/id6749824870' },
+      { label: 'Employee ops · Google Play', url: 'https://play.google.com/store/apps/details?id=com.eaglesCarEmplyee.sevenp.app' }
+    ],
+    shots: [['eagles-1.webp', 'Customer onboarding'], ['eagles-2.webp', 'Fleet home'], ['eagles-3.webp', 'Car details'], ['eaglesemp-1.webp', 'Employee home'], ['eaglesemp-2.webp', 'Ops bookings'], ['eaglesemp-3.webp', 'Vehicle']] },
   { id: 'mas', live: true, icon: 'assets/icons/mas.png', name: 'Mas Academy', short: 'Mas', mono: 'MA', color: '#0FB5C9', ink: '#0B0B0F', cat: 'Education · LMS', year: '2025', metric: 'Offline encrypted video', platform: 'Flutter · iOS & Android',
     blurb: 'A production LMS client on the 7P SaaS platform. Students take courses with secure offline video that only plays inside the app.',
     did: ['Production LMS on a shared modular codebase', 'Secure offline encrypted video downloading', 'Learning progress tracking across course modules'],
@@ -57,23 +55,53 @@ const PROJECTS = [
     appStore: 'https://apps.apple.com/eg/app/%D9%85%D8%A7%D8%B3-%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A/id6756302732',
     shots: [['mas-1.webp', 'Home'], ['mas-2.webp', 'Courses'], ['mas-3.webp', 'Lesson'], ['mas-4.webp', 'Offline video']] },
   { id: 'khaled', live: true, icon: 'assets/icons/khaled.png', name: 'Dr. Khaled Ahmed', short: 'Dr Khaled', mono: 'DK', color: '#FF5A36', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'New UI · live', platform: 'Flutter · iOS & Android',
-    blurb: 'Fully redesigned LMS application built on the scalable UI architecture I helped design for the SaaS platform — live on both stores. Representative of similar SaaS clients such as QIMAH Academy and ElGendy ECU.',
+    blurb: 'Fully redesigned LMS application built on the scalable UI architecture I helped design for the SaaS platform — live on both stores.',
     did: ['Complete UI redesign on the new modular system', 'Released as a production SaaS client', 'Synced features via shared GitHub workflows'],
     play: 'https://play.google.com/store/apps/details?id=com.drKhaledAhmed.lms.app.sevenp',
     appStore: 'https://apps.apple.com/eg/app/%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D8%AE%D8%A7%D9%84%D8%AF-%D8%A7%D8%AD%D9%85%D8%AF/id6738958767',
     shots: [['khaled-1.webp', 'Home'], ['khaled-2.webp', 'Courses'], ['khaled-3.webp', 'Lesson'], ['khaled-4.webp', 'Progress']] },
+  { id: 'elgendy', live: true, icon: 'assets/icons/elgendy.png', name: 'ElGendy ECU', short: 'ElGendy', mono: 'EG', color: '#2BB673', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'Automotive training', platform: 'Flutter · iOS & Android',
+    blurb: 'Automotive training LMS for modern vehicle electronics — recorded courses and engineering consultations on the shared SaaS UI system.',
+    did: ['Production LMS client on the modular UI architecture', 'Courses for vehicle electronics and diagnostics', 'Released on Google Play and App Store'],
+    play: 'https://play.google.com/store/apps/details?id=com.elgendyecu.academy.sevenp',
+    appStore: 'https://apps.apple.com/eg/app/elgendyecu/id6478237320',
+    shots: [['elgendy-1.webp', 'Home'], ['elgendy-2.webp', 'Courses'], ['elgendy-3.webp', 'Lesson'], ['elgendy-4.webp', 'Details']] },
+  { id: 'qimah', live: true, icon: 'assets/icons/qimah.png', name: 'QIMAH Academy', short: 'QIMAH', mono: 'QA', color: '#7B3FF2', ink: '#FFFFFF', cat: 'Education · LMS', year: '2026', metric: 'Live LMS client', platform: 'Flutter · iOS & Android',
+    blurb: 'LMS SaaS client for courses, lessons, assessments and progress tracking — shipped on Google Play and the App Store.',
+    did: ['Courses, lessons and assessments', 'Learning progress tracking', 'Production SaaS client release'],
+    play: 'https://play.google.com/store/apps/details?id=com.qema.sevenp.app',
+    appStore: 'https://apps.apple.com/eg/app/qimah-academy/id6802637910',
+    shots: [['qimah-1.webp', 'Home'], ['qimah-2.webp', 'Courses'], ['qimah-3.webp', 'Lesson'], ['qimah-4.webp', 'Progress']] },
   { id: 'edutrend', live: true, icon: 'assets/icons/edutrend.webp', name: 'EduTrend', short: 'EduTrend', mono: 'ET', color: '#FF4FA3', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'AI-powered LMS', platform: 'Flutter',
-    blurb: 'Educational LMS with AI-powered learning tools for instructors and students — course management, content delivery and progress tracking on the 7P SaaS stack.',
+    blurb: 'Educational LMS with AI-powered learning tools for instructors and students — course management, content delivery and progress tracking.',
     did: ['AI-powered learning tools', 'Course management for instructors', 'Student content delivery and progress tracking'],
     play: 'https://play.google.com/store/apps/details?id=com.EduTrend.sevenp.app',
     appStore: '',
     shots: [['edutrend-1.webp', 'Home'], ['edutrend-2.webp', 'Courses'], ['edutrend-3.webp', 'Lesson'], ['edutrend-4.webp', 'AI tools'], ['edutrend-5.webp', 'Progress']] },
-  { id: 'hadota', live: true, icon: 'assets/icons/hadota.png', name: 'Hadota Academy', short: 'Hadota', mono: 'HA', color: '#2BB673', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'Live on App Store', platform: 'Flutter · iOS & Android',
-    blurb: 'All-in-one LMS client for courses, lessons, PDFs, exams, homework and progress tracking — shipped on the 7P SaaS platform and live on the stores.',
+  { id: 'hadota', live: true, icon: 'assets/icons/hadota.png', name: 'Hadota Academy', short: 'Hadota', mono: 'HA', color: '#FF8A00', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'Live on stores', platform: 'Flutter · iOS & Android',
+    blurb: 'All-in-one LMS client for courses, lessons, PDFs, exams, homework and progress tracking.',
     did: ['Courses, lessons and assessments', 'Homework and progress tracking', 'Production SaaS client release'],
     play: 'https://play.google.com/store/apps/details?id=com.hadota.sevenp.app',
     appStore: 'https://apps.apple.com/eg/app/hadota-academy/id6749317482',
     shots: [['hadota-1.webp', 'Home'], ['hadota-2.webp', 'Courses'], ['hadota-3.webp', 'Lesson'], ['hadota-4.webp', 'Progress']] },
+  { id: 'senior', live: true, icon: 'assets/icons/senior.webp', name: 'Senior Academy', short: 'Senior', mono: 'SA', color: '#3D7BFF', ink: '#FFFFFF', cat: 'Education · LMS', year: '2026', metric: 'Live LMS client', platform: 'Flutter',
+    blurb: 'Learning platform where users buy courses or lessons, watch videos, open PDFs, take exams, submit homework and track progress.',
+    did: ['Course and lesson purchases', 'Video, PDF, exams and homework', 'Progress tracking'],
+    play: 'https://play.google.com/store/apps/details?id=com.seniorAcademy.sevenp.app',
+    appStore: '',
+    shots: [['senior-1.webp', 'Home'], ['senior-2.webp', 'Courses'], ['senior-3.webp', 'Lesson'], ['senior-4.webp', 'Progress']] },
+  { id: 'businessmart', live: true, icon: 'assets/icons/businessmart.png', name: 'BusinesSmart', short: 'BusinesSmart', mono: 'BS', color: '#0FB5C9', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'Live on stores', platform: 'Flutter · iOS & Android',
+    blurb: 'All-in-one business learning platform for courses, lessons, videos, PDFs, exams, homework and progress tracking.',
+    did: ['Course catalog and lesson playback', 'Exams, homework and progress', 'Shipped on Google Play and App Store'],
+    play: 'https://play.google.com/store/apps/details?id=com.businessSmart.sevenp.app',
+    appStore: 'https://apps.apple.com/eg/app/business-smart/id6746670301',
+    shots: [['businessmart-1.webp', 'Home'], ['businessmart-2.webp', 'Courses'], ['businessmart-3.webp', 'Lesson'], ['businessmart-4.webp', 'Progress']] },
+  { id: 'step', live: true, icon: 'assets/icons/step.png', name: 'Step Academy', short: 'Step', mono: 'ST', color: '#6BA82A', ink: '#0B0B0F', cat: 'Education · LMS', year: '2026', metric: 'Live on App Store', platform: 'Flutter · iOS',
+    blurb: 'Modern LMS client for structured courses and flexible mobile learning — shipped on the App Store from the shared SaaS platform.',
+    did: ['Course and lesson delivery', 'Mobile learning experience', 'Production SaaS client release'],
+    play: '',
+    appStore: 'https://apps.apple.com/eg/app/step-academy/id6826789297',
+    shots: [['step-1.jpg', 'Home'], ['step-2.jpg', 'Courses'], ['step-3.jpg', 'Lesson'], ['step-4.jpg', 'Progress']] },
   { id: 'linkai', live: false, icon: '', name: 'LinkAI', short: 'LinkAI', mono: 'AI', color: '#7FA6FF', ink: '#0B0B0F', cat: 'Graduation · AI', year: '2025', metric: 'Grade A · college', platform: 'Flutter · Clean Architecture',
     blurb: 'AI-powered recruitment app with automated voice interviews. Graduation project at Ain Shams University — graded A.',
     did: ['Automated voice interview flow', 'Clean Architecture and scalable state management', 'Recruitment workflow from screening to interview'],
@@ -205,12 +233,19 @@ function homeView() {
 function projectBody(p) {
   const did = p.did.map((d) => `<div class="feat"><i style="background:${p.color}"></i>${esc(d)}</div>`).join('');
   const storeButtons = [];
-  if (p.play) storeButtons.push(`<a class="btn light" ${ext(p.play)}>Google Play</a>`);
-  if (p.appStore) storeButtons.push(`<a class="btn ghost" ${ext(p.appStore)}>App Store</a>`);
+  if (p.companions && p.companions.length) {
+    p.companions.forEach((c, i) => {
+      storeButtons.push(`<a class="btn ${i === 0 ? 'light' : 'ghost'}" ${ext(c.url)}>${esc(c.label)}</a>`);
+    });
+  } else {
+    if (p.play) storeButtons.push(`<a class="btn light" ${ext(p.play)}>Google Play</a>`);
+    if (p.appStore) storeButtons.push(`<a class="btn ghost" ${ext(p.appStore)}>App Store</a>`);
+  }
   if (p.github) storeButtons.push(`<a class="btn ghost" ${ext(p.github)}>GitHub</a>`);
   const badge = p.live
     ? `<span class="status-badge live">Live on stores</span>`
     : `<span class="status-badge college">College / personal</span>`;
+  const storeLayout = storeButtons.length > 2 ? 'stack-col' : 'two';
   return `<div class="stack-col">
     <div class="proj-hero rise" style="background:${p.color};color:${p.ink}">
       <span class="ghost">${p.mono}</span>
@@ -229,7 +264,7 @@ function projectBody(p) {
     </div>` : ''}
     <p class="para rise" style="animation-delay:.18s">${esc(p.blurb)}</p>
     <div class="stack-col rise" style="gap:8px;animation-delay:.26s"><span class="kicker">INSIDE THE APP</span>${did}</div>
-    ${storeButtons.length ? `<div class="two rise" style="animation-delay:.34s">${storeButtons.join('')}</div>` : ''}
+    ${storeButtons.length ? `<div class="${storeLayout} rise" style="gap:8px;animation-delay:.34s">${storeButtons.join('')}</div>` : ''}
     <button class="next" data-action="next">Next app →</button>
   </div>`;
 }
